@@ -39,8 +39,8 @@
                         <tr>
                             <td class="font-medium text-slate-800">{{ $role->title }}</td>
                             <td><code class="rounded bg-slate-100 px-1.5 py-0.5 text-xs text-slate-700">{{ $role->slug }}</code></td>
-                            <td class="text-center"><span class="acl-badge acl-badge-info">{{ $role->permissions()->count() }}</span></td>
-                            <td class="text-center"><span class="acl-badge acl-badge-info">{{ $role->menus()->count() }}</span></td>
+                            <td class="text-center"><span class="acl-badge acl-badge-info">{{ $role->permissions_count }}</span></td>
+                            <td class="text-center"><span class="acl-badge acl-badge-info">{{ $role->menus_count }}</span></td>
                             <td class="text-center">
                                 @if ($role->is_active)
                                     <span class="acl-badge acl-badge-success">Active</span>

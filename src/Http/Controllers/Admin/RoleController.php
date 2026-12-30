@@ -15,7 +15,7 @@ class RoleController extends Controller
 {
     public function index()
     {
-        $roles = Role::all();
+        $roles = Role::withCount(['permissions', 'menus'])->get();
         return view('acl::admin.roles.index', compact('roles'));
     }
 
